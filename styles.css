@@ -1,0 +1,93 @@
+/* ====== CABECERA ====== */
+.site-header {
+  background-color: #004f9e; /* azul corporativo */
+  color: white;
+  padding: 10px 20px;
+  position: sticky; /* cabecera fija arriba */
+  top: 0;
+  z-index: 1000;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-logo {
+  width: 60px;
+  height: auto;
+}
+
+/* Texto central */
+.logo {
+  flex: 1;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+/* Botón menú (móvil) */
+.nav-toggle {
+  margin-left: 15px;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  color: white;
+  cursor: pointer;
+  display: none; /* oculto en escritorio */
+}
+
+/* ====== NAVEGACIÓN ====== */
+.main-nav {
+  background-color: #003b7a;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex; /* horizontal en escritorio */
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.nav-list li {
+  margin: 0 10px;
+}
+
+.nav-list a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.nav-list a:hover {
+  background-color: #ffd100; /* amarillo al pasar */
+  color: #004f9e;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: block; /* visible en móvil */
+  }
+  .nav-list {
+    display: none; /* oculto por defecto en móvil */
+    flex-direction: column;
+    align-items: center;
+    background-color: #003b7a;
+  }
+  .nav-list.open {
+    display: flex; /* se despliega al hacer click */
+  }
+  .nav-list li {
+    margin: 10px 0;
+  }
+}
